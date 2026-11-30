@@ -20,10 +20,20 @@ In 2026 a pitch in China showed suppliers didn't care about cybersecurity compli
 
 Also:
 
-- [Gatelet](https://github.com/callmechristian/gatelet), an open-source link gate, live at [gatelet.app](https://gatelet.app)
 - a multi-store commerce engine on Vendure (private for now)
 - talks: ["Privacy is Dead"](https://28digital.eu/newsroom/events/2026/cynergy-2026/) at 28DIGITAL's Cynergy 2026 (Bucharest Tech Week), and a talk on my Erasmus for Young Entrepreneurs exchange (Entrepreneur in Residence at [Ingram Technologies](https://ingram.tech/team), Brussels, Feb–Jun 2026) at the 28DIGITAL Master School graduation, Aalto, November 2026
 - upcoming: AI and security masterclasses for the startups in 28DIGITAL's MentorMe programme (December 2026 and January 2027)
+
+## Open source
+
+I open-source what I can:
+
+- [goose-desktop](https://github.com/callmechristian/goose-desktop) (MIT): the desktop half of GoOSe
+- [Gatelet](https://github.com/callmechristian/gatelet) (AGPL-3.0): a link gate behind Cloudflare Turnstile, a password or both, live at [gatelet.app](https://gatelet.app)
+- [cf-cloak](https://github.com/choicefirst/cf-cloak) (AGPL-3.0): the tracker-blocking engine from the ChoiceFirst days
+- [testosaurus-plugin](https://github.com/testosaurus-dev/testosaurus-plugin) (MIT): Testosaurus for Claude Code
+- [qnctrl](https://github.com/callmechristian/qnctrl) (MIT) and [irmr](https://github.com/callmechristian/irmr) (GPL-3.0): the code behind my thesis and my IEEE paper
+- [pi-notify-sound](https://github.com/callmechristian/pi-notify-sound) (MIT): sound cues for the pi coding agent
 
 ## Research and earlier work
 
