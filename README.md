@@ -6,7 +6,7 @@ Kraków, Poland (my eighth country; I speak six languages) · [Website](https://
 
 ## Goose Data
 
-I founded it in December 2024 as ChoiceFirst, a consumer privacy app that 28DIGITAL (EIT Digital) invested in through its [MentorMe](https://28digital.eu/mentor-me/) accelerator. In 2026 it pivoted to two products:
+I founded it in December 2024 as ChoiceFirst, a consumer privacy app that 28DIGITAL (EIT Digital) invested in through its [MentorMe](https://28digital.eu/mentor-me/) accelerator. In 2026 I reframed it as a cybersecurity-compliance bridge for suppliers and pitched it in China; talking to the suppliers afterwards showed it was a non-issue for them, so I dropped it. I concluded that privacy is dead, the title of my Cynergy talk, and pivoted the company to two products:
 
 **[Testosaurus](https://testosaurus.dev)** is the main bet. Beta testers report what frustrates them; Testosaurus groups and ranks the reports so your coding agent can ship the fix as a tested pull request. Live SaaS, free for one app. The [Claude Code plugin](https://github.com/testosaurus-dev/testosaurus-plugin) is open source.
 
