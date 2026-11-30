@@ -18,7 +18,12 @@ From the privacy days, the tracker-blocking engine is open source: [cf-cloak](ht
 
 **[GoOSe](https://github.com/callmechristian/goose-desktop)** is my own AI-first Linux desktop (open source), and it is where the work happens. A voice agent reads my mail and keeps my notes. Each task goes to the model that fits it on cost and quality (Claude, Codex, GLM or a local model), and the system replays its own runs to improve itself. Tests and builds run on a home server. Most of the commits in my graph this year came out of that setup.
 
-Also: [Gatelet](https://github.com/callmechristian/gatelet), an open-source link gate, live at [gatelet.app](https://gatelet.app); a multi-store commerce engine on Vendure (private for now); AI and security masterclasses for the startups in 28DIGITAL's MentorMe programme; and my talk ["Privacy is Dead"](https://28digital.eu/newsroom/events/2026/cynergy-2026/) at 28DIGITAL's Cynergy 2026 (Bucharest Tech Week).
+Also:
+
+- [Gatelet](https://github.com/callmechristian/gatelet), an open-source link gate, live at [gatelet.app](https://gatelet.app)
+- a multi-store commerce engine on Vendure (private for now)
+- talks: ["Privacy is Dead"](https://28digital.eu/newsroom/events/2026/cynergy-2026/) at 28DIGITAL's Cynergy 2026 (Bucharest Tech Week), and the 28DIGITAL Master School graduation (Aalto, November 2026) on my Erasmus for Young Entrepreneurs exchange as Entrepreneur in Residence at [Ingram Technologies](https://ingram.tech/team), Brussels
+- AI and security masterclasses for the startups in 28DIGITAL's MentorMe programme
 
 ## Research and earlier work
 
