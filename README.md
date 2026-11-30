@@ -18,7 +18,7 @@ Stockholm · [LinkedIn](https://www.linkedin.com/in/simanchristian)
 
 - **[ChoiceFirst](https://choicefirst.eu)**: a consumer privacy startup I founded and that 28DIGITAL (EIT Digital) invested in. It blocks trackers and files data-deletion requests for its users. The engine is the part users have to trust most, so it is open source: [cf-cloak](https://github.com/choicefirst/cf-cloak).
 - **Quantum communication** (KTH master's thesis, with I3S-CNRS): reinforcement-learning agents (PPO, DDPG) that keep qubit error rates down on a photonic entanglement link over optical fibre while temperature and wind push it around. [Thesis](https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-360324) · [code](https://github.com/callmechristian/qnctrl)
-- **Edge AI**: a CNN that tells normal heartbeats from arrhythmias, running on an STM32 microcontroller ([heartbeat-detector-stm32](https://github.com/callmechristian/heartbeat-detector-stm32)), and benchmarks of ImageNet models on constrained hardware ([nn-on-edge-simulation-benchmarks](https://github.com/callmechristian/nn-on-edge-simulation-benchmarks)).
+- **Edge AI**: a heart-sound classifier (1-D CNN, 16-bit fixed point) running on an STM32 microcontroller in 135 ms per second of audio ([heartbeat-detector-stm32](https://github.com/callmechristian/heartbeat-detector-stm32)), and benchmarks of ImageNet models on constrained hardware ([nn-on-edge-simulation-benchmarks](https://github.com/callmechristian/nn-on-edge-simulation-benchmarks)).
 
 ## How I work
 
