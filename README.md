@@ -1,28 +1,27 @@
 # Christian Simăn-Cherecheș
 
-I take products from idea to production on my own: neural nets on microcontrollers, reinforcement learning for quantum links, and now AI products that I build and run with a team of coding agents.
+Founder of Goose Data. I take products from idea to production: neural nets on microcontrollers, reinforcement learning for quantum links, and now AI products. I pick the right AI for each job, from frontier and open models (Claude, DeepSeek, GLM, Qwen) to local models, classifiers, small neural nets and media models. How I build with AI is part of the craft.
 
-Stockholm · [LinkedIn](https://www.linkedin.com/in/simanchristian)
+Kraków, Poland (my eighth country; I speak six languages) · [Website](https://callmechristian.github.io) · [LinkedIn](https://www.linkedin.com/in/simanchristian)
 
-## Building now
+## Goose Data
 
-**[Testosaurus](https://testosaurus.dev)**: beta testers report what frustrates them; Testosaurus groups and ranks the reports so your coding agent can ship the fix as a tested pull request. Live SaaS. The [Claude Code plugin](https://github.com/testosaurus-dev/testosaurus-plugin) is open source.
+I founded it in December 2024 as ChoiceFirst, a consumer privacy app that 28DIGITAL (EIT Digital) invested in. In 2026 it pivoted to two products:
+
+**[Testosaurus](https://testosaurus.dev)** is the main bet. Beta testers report what frustrates them; Testosaurus groups and ranks the reports so your coding agent can ship the fix as a tested pull request. Live SaaS, free for one app. The [Claude Code plugin](https://github.com/testosaurus-dev/testosaurus-plugin) is open source.
 
 **[Zimzo](https://zimzo.app)**: AI photo and video effects for consumers, starting from an ordinary phone snapshot. On the web and Android.
 
-**GoOSe**: my own AI-first Linux desktop. A voice agent reads my mail, keeps my notes, sends each task to Claude, Codex or a local model by cost, and replays its own runs to improve itself. It is the reason one person can ship this much.
-
-**Commerce platform** (private for now): a multi-store engine on Vendure, with supplier sourcing and cross-border fulfilment across the EU, built to launch niche shops fast.
-
-## Earlier
-
-- **ChoiceFirst**: a consumer privacy startup I founded and that 28DIGITAL (EIT Digital) invested in. It blocks trackers and files data-deletion requests for its users. The engine is the part users have to trust most, so it is open source: [cf-cloak](https://github.com/choicefirst/cf-cloak).
-- **Quantum communication** (KTH master's thesis, with I3S-CNRS): reinforcement-learning agents (PPO, DDPG) that keep qubit error rates down on a photonic entanglement link over optical fibre while temperature and wind push it around. [Thesis](https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-360324) · [code](https://github.com/callmechristian/qnctrl)
-- **Gesture-to-infrared control** (bachelor thesis; first-author IEEE paper, ICCC 2022, 12 citations): hand-gesture recognition on a Raspberry Pi 4B that drives infrared remote signals. [Paper](https://doi.org/10.1109/ICCC54292.2022.9805963) · [code](https://github.com/callmechristian/irmr)
-- **Edge AI**: a heart-sound classifier (1-D CNN, 16-bit fixed point) running on an STM32 microcontroller in 135 ms per second of audio ([heartbeat-detector-stm32](https://github.com/callmechristian/heartbeat-detector-stm32)), and benchmarks of ImageNet models on constrained hardware ([nn-on-edge-simulation-benchmarks](https://github.com/callmechristian/nn-on-edge-simulation-benchmarks)).
+From the privacy days, the tracker-blocking engine is open source: [cf-cloak](https://github.com/choicefirst/cf-cloak).
 
 ## How I work
 
-One engineer and a fleet of agents. Opus plans and reviews, Sonnet builds, Haiku does the sweeps, and tests run on a home server. Most of the commits in my graph this year came out of that loop.
+**GoOSe** is my own AI-first Linux desktop, and it is where the work happens. A voice agent reads my mail and keeps my notes. Each task goes to the model that fits it on cost and quality (Claude, Codex, GLM or a local model), and the system replays its own runs to improve itself. Tests and builds run on a home server. Most of the commits in my graph this year came out of that setup.
 
-I also teach AI and security masterclasses to the startups in 28DIGITAL's MentorMe programme.
+Also: a multi-store commerce engine on Vendure (private for now), AI and security masterclasses for the startups in 28DIGITAL's MentorMe programme, and my talk "Privacy is Dead" at 28DIGITAL's Cynergy 2026 (Bucharest Tech Week).
+
+## Research and earlier work
+
+- **Quantum communication** (KTH master's thesis, 2024, with I3S-CNRS): reinforcement-learning agents (PPO, DDPG) that keep qubit error rates down in a simulation of a photonic entanglement experiment over optical fibre, with temperature and wind modelled from real weather data. [Thesis](https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-360324) · [code](https://github.com/callmechristian/qnctrl)
+- **Gesture-to-infrared control** (bachelor thesis; first-author IEEE paper, ICCC 2022, 12 citations): hand-gesture recognition on a Raspberry Pi 4B that drives infrared remote signals. [Paper](https://doi.org/10.1109/ICCC54292.2022.9805963) · [code](https://github.com/callmechristian/irmr)
+- **Edge AI**: a heart-sound classifier (1-D CNN, 16-bit fixed point) running on an STM32 microcontroller in 135 ms per second of audio ([heartbeat-detector-stm32](https://github.com/callmechristian/heartbeat-detector-stm32)), and benchmarks of ImageNet models on constrained hardware ([nn-on-edge-simulation-benchmarks](https://github.com/callmechristian/nn-on-edge-simulation-benchmarks)).
